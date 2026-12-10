@@ -56,4 +56,4 @@ foreach (var jarat in jaratok)
 
 File.WriteAllLines("fapados_jaratok.txt", fapadosJaratok);
 
-Console.WriteLine($"A fapados_jaratok.txt fájlba {fapadosJaratok.Count} darab járat került elmentésre.");
+Console.WriteLine($"Sikeresen elmentve {fapadosJaratok.Count} db 30000 FT alatti járat a 'fapados_jaratok.txt' fájlba.");
