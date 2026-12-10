@@ -44,3 +44,16 @@ if (!talalat)
 {
     Console.WriteLine("Nem található ilyen légitársaság.");
 }
+List<string> fapadosJaratok = new List<string>();
+
+foreach (var jarat in jaratok)
+{
+    if (jarat.Jegyar < 30000)
+    {
+        fapadosJaratok.Add(jarat.ToString());
+    }
+}
+
+File.WriteAllLines("fapados_jaratok.txt", fapadosJaratok);
+
+Console.WriteLine($"A fapados_jaratok.txt fájlba {fapadosJaratok.Count} darab járat került elmentésre.");
